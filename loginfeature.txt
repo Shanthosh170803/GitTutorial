@@ -1,0 +1,12 @@
+STEPS:
+1.Open Github.(personal account)
+2.click on new to create a new repository(repo is called as project).
+3.Give proper name and description.
+4.Add readme.md compulsory because blank repository cannot be cloned.
+5.Create a project.
+6.Add team members (setting->collaborators->add people) and give the public git repository name. Once the member accepts the request they will be able to see the project on the repository section.
+7.Go to repo and add branches and then copy https clone url.
+8.Go to your respective folder and right click and select GitBash(in thisPC or respective disk)
+9.Once GitBash cli is open, type git clone <url>.
+10.set the global settings only one (git config --global user.name <githubusername>)(git config --global email <githubemail>)
+11.
